@@ -1,5 +1,5 @@
 from registro import registrar_usuarios
-from acceso import iniciar_sesion
+from login import iniciar_sesion
 from diccionarios import (crear_lista_jugadores, mostrar_jugadores,
                           agregar_jugador, insertar_jugador,
                           eliminar_por_nombre, eliminar_ultimo,
@@ -15,11 +15,11 @@ if __name__ == "__main__":
         while True:
             print("\n===== MENÚ PRINCIPAL =====")
             print("1. Mostrar todos los jugadores")
-            print("2. Agregar jugador al final (append)")
-            print("3. Insertar jugador en posición (insert)")
-            print("4. Eliminar jugador por nombre (remove)")
-            print("5. Eliminar último jugador (pop)")
-            print("6. Ordenar por partidos ganados (sort)")
+            print("2. Agregar jugador al final")
+            print("3. Insertar jugador en posición específica")
+            print("4. Eliminar jugador por nombre")
+            print("5. Eliminar último jugador")
+            print("6. Ordenar por partidos ganados")
             print("7. Salir")
             opcion = input("Seleccione una opción: ")
 

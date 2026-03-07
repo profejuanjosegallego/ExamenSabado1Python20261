@@ -14,4 +14,4 @@ def iniciar_sesion(usuarios):
         print(f"Credenciales incorrectas.. Intentos restantes: {intentos}")
         
     print("Cuenta bloqueada temporalmente. ❌")
-    return None  # ← bloqueo explícito
+    return None 

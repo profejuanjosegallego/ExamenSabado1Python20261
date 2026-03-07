@@ -22,7 +22,7 @@ def crear_jugador():
 
 def crear_lista_jugadores():
     jugadores_tenis = []
-    for _ in range(10):
+    for _ in range(2):
         jugador = crear_jugador()
         jugadores_tenis.append(jugador)
     return jugadores_tenis
